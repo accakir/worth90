@@ -40,10 +40,15 @@ def fetch_match_content(match_id: str) -> dict:
     resp = requests.get(url, headers=HEADERS, timeout=15)
     resp.raise_for_status()
     m = re.search(
-        r'<script id="__NEXT_DATA__" type="application/json">(.+?)</script>',
+        r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.+?)</script>',
         resp.text,
+        re.DOTALL,
     )
     if not m:
+        print(
+            f"[DEBUG] status={resp.status_code} len={len(resp.text)} "
+            f"has_marker={'__NEXT_DATA__' in resp.text} head={resp.text[:300]!r}"
+        )
         raise ValueError(f"__NEXT_DATA__ bulunamadi: match_id={match_id}")
     next_data = json.loads(m.group(1))
     return next_data["props"]["pageProps"]["content"]
