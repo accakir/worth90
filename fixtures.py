@@ -14,15 +14,20 @@ def fetch_league_matches(league_id: int) -> list[dict]:
     resp.raise_for_status()
 
     m = re.search(
-        r'<script id="__NEXT_DATA__" type="application/json">(.+?)</script>',
+        r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.+?)</script>',
         resp.text,
+        re.DOTALL,
     )
     if not m:
+        print(
+            f"[DEBUG] status={resp.status_code} len={len(resp.text)} "
+            f"has_marker={'__NEXT_DATA__' in resp.text} head={resp.text[:300]!r}"
+        )
         raise ValueError(f"__NEXT_DATA__ bulunamadı: league_id={league_id}")
 
     next_data = json.loads(m.group(1))
     page_props = next_data["props"]["pageProps"]
-    all_matches = page_props["fixtures"]["allMatches"]
+    return page_props["fixtures"]["allMatches"]
     return all_matches
 
 
