@@ -15,6 +15,7 @@ bu yüzden büyük hacimlerde YAVAŞ çalışır -- bu bilinçli bir tercih.
 
 import json
 import os
+import sys
 
 from leagues import LEAGUE_IDS
 from fixtures import finished_matches_since
@@ -56,6 +57,8 @@ def main() -> None:
 
     total_new = 0
     total_highlights_found = 0
+    attempted = 0
+    failed = 0
 
     for league_name, league_id in LEAGUE_IDS.items():
         if league_id is None:
@@ -63,10 +66,12 @@ def main() -> None:
             continue
 
         print(f"[TARA] {league_name} (id={league_id})")
+        attempted += 1
         try:
             new_matches = finished_matches_since(league_id, existing_ids)
         except Exception as exc:  # noqa: BLE001
             print(f"[HATA] {league_name} fikstür çekilemedi: {exc}")
+            failed += 1
             continue
 
         print(f"  -> {len(new_matches)} yeni biten maç bulundu")
@@ -123,6 +128,11 @@ def main() -> None:
         f"\nToplam {total_new} yeni maç puanlandı, "
         f"{total_highlights_found} yeni özet bulundu. data/matches.json güncellendi."
     )
+
+    # Tüm ligler başarısız olduysa işi kırmızı bitir, sessizce geçmesin
+    if attempted and failed == attempted:
+        print("[KRİTİK] Hiçbir lig çekilemedi.")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
