@@ -18971,7 +18971,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Cagliari - Milan' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Cagliari - AC Milan - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=7mVq9ONqK9M",
+      "Tarih": "2026-11-30T21:55:30Z"
     }
   },
   "5904814": {
@@ -20373,6 +20377,29 @@
     "boxed": false,
     "highlight": {
       "Durum": "❌ 'Torreense - Celtic' playlist'te bulunamadı."
+    }
+  },
+  "5868145": {
+    "match_id": "5868145",
+    "league": "La Liga",
+    "date": "2026-11-30T20:00:00Z",
+    "home": "Espanyol",
+    "away": "Getafe",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 28.1,
+    "drama_score": 21.09,
+    "domination_raw": 23.74,
+    "domination_score": 13.72,
+    "score": 21.1,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Espanyol - Getafe - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=2j3pb4LMe8g",
+      "Tarih": "2026-11-30T22:17:06Z"
     }
   }
 }
