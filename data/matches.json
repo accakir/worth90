@@ -19040,7 +19040,11 @@
     "badge": "Uyutabilir",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Samsunspor - Gençlerbirliği' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Samsunspor - Gençlerbirliği | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=cwVTtd1FZ3U",
+      "Tarih": "2026-12-01T13:36:14Z"
     }
   },
   "5904812": {
@@ -19059,7 +19063,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Gaziantep FK - Amed Sportif' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Gaziantep FK - Amed SF | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=m4TldreT6YE",
+      "Tarih": "2026-12-01T14:53:00Z"
     }
   },
   "5904817": {
@@ -20400,6 +20408,29 @@
       "Başlık": "Espanyol - Getafe - Maç Özeti - LaLiga 2026/27",
       "URL": "https://www.youtube.com/watch?v=2j3pb4LMe8g",
       "Tarih": "2026-11-30T22:17:06Z"
+    }
+  },
+  "5795539": {
+    "match_id": "5795539",
+    "league": "Premier Lig",
+    "date": "2026-12-01T20:00:00Z",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 50.13,
+    "drama_score": 37.62,
+    "domination_raw": 42.34,
+    "domination_score": 24.47,
+    "score": 31.0,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Hull City - Ipswich Town | 9. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=6PA104jUUOU",
+      "Tarih": "2026-10-31T17:32:08Z"
     }
   }
 }
