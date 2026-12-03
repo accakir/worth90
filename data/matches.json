@@ -19086,7 +19086,11 @@
     "badge": "Uyutabilir",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Çorum FK - Kocaelispor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Çorum FK - Kocaelispor | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=1sQRDtnH1_E",
+      "Tarih": "2026-12-01T14:56:57Z"
     }
   },
   "5904813": {
@@ -19105,7 +19109,11 @@
     "badge": "Uyutabilir",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Eyüpspor - Başakşehir' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Eyüpspor - Başakşehir | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=sFv2dt-0-to",
+      "Tarih": "2026-12-01T15:47:27Z"
     }
   },
   "5904818": {
@@ -19124,7 +19132,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Fenerbahçe - Erzurumspor FK' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Fenerbahçe - Erzurumspor FK | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=xiZOSW7uq90",
+      "Tarih": "2026-12-01T16:45:02Z"
     }
   },
   "5904816": {
@@ -20431,6 +20443,236 @@
       "Başlık": "Hull City - Ipswich Town | 9. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "URL": "https://www.youtube.com/watch?v=6PA104jUUOU",
       "Tarih": "2026-10-31T17:32:08Z"
+    }
+  },
+  "5795538": {
+    "match_id": "5795538",
+    "league": "Premier Lig",
+    "date": "2026-12-02T19:30:00Z",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 77.2,
+    "drama_score": 57.94,
+    "domination_raw": 61.92,
+    "domination_score": 35.78,
+    "score": 57.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Chelsea - Crystal Palace | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=9Y7fP2f4dC0",
+      "Tarih": "2026-12-02T22:43:29Z"
+    }
+  },
+  "5795540": {
+    "match_id": "5795540",
+    "league": "Premier Lig",
+    "date": "2026-12-02T19:30:00Z",
+    "home": "Hull City",
+    "away": "Nottingham Forest",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 69.7,
+    "drama_score": 52.31,
+    "domination_raw": 62.56,
+    "domination_score": 36.15,
+    "score": 52.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Hull City - Nottingham Forest | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=LYoJg5dK3KM",
+      "Tarih": "2026-12-02T22:14:32Z"
+    }
+  },
+  "5795541": {
+    "match_id": "5795541",
+    "league": "Premier Lig",
+    "date": "2026-12-02T19:30:00Z",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 55.25,
+    "drama_score": 41.46,
+    "domination_raw": 43.06,
+    "domination_score": 24.88,
+    "score": 41.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Liverpool - Sunderland | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=_DeczrOnu08",
+      "Tarih": "2026-12-02T22:07:21Z"
+    }
+  },
+  "5795542": {
+    "match_id": "5795542",
+    "league": "Premier Lig",
+    "date": "2026-12-02T19:30:00Z",
+    "home": "Manchester City",
+    "away": "Leeds United",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 27.13,
+    "drama_score": 20.36,
+    "domination_raw": 13.72,
+    "domination_score": 7.93,
+    "score": 14.1,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Newcastle United - Manchester United | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=G1rCcpjPF5w",
+      "Tarih": "2026-12-02T23:24:35Z"
+    }
+  },
+  "5795535": {
+    "match_id": "5795535",
+    "league": "Premier Lig",
+    "date": "2026-12-02T20:15:00Z",
+    "home": "AFC Bournemouth",
+    "away": "Brighton & Hove Albion",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 50.98,
+    "drama_score": 38.26,
+    "domination_raw": 36.88,
+    "domination_score": 21.31,
+    "score": 38.3,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Bournemouth - Brighton | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=IABeo6Rcxjg",
+      "Tarih": "2026-12-02T23:06:10Z"
+    }
+  },
+  "5795536": {
+    "match_id": "5795536",
+    "league": "Premier Lig",
+    "date": "2026-12-02T20:15:00Z",
+    "home": "Aston Villa",
+    "away": "Everton",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 57.72,
+    "drama_score": 43.32,
+    "domination_raw": 40.43,
+    "domination_score": 23.36,
+    "score": 43.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Aston Villa - Everton | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=bTuGm3-9J18",
+      "Tarih": "2026-12-02T22:55:14Z"
+    }
+  },
+  "5795537": {
+    "match_id": "5795537",
+    "league": "Premier Lig",
+    "date": "2026-12-02T20:15:00Z",
+    "home": "Brentford",
+    "away": "Arsenal",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 66.69,
+    "drama_score": 50.05,
+    "domination_raw": 50.07,
+    "domination_score": 28.93,
+    "score": 50.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Brentford - Arsenal | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=V5Sy2yeYyCc",
+      "Tarih": "2026-12-02T23:00:33Z"
+    }
+  },
+  "5795543": {
+    "match_id": "5795543",
+    "league": "Premier Lig",
+    "date": "2026-12-02T20:15:00Z",
+    "home": "Newcastle United",
+    "away": "Manchester United",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 51.48,
+    "drama_score": 38.64,
+    "domination_raw": 41.82,
+    "domination_score": 24.17,
+    "score": 38.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Newcastle United - Manchester United | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=G1rCcpjPF5w",
+      "Tarih": "2026-12-02T23:24:35Z"
+    }
+  },
+  "5868239": {
+    "match_id": "5868239",
+    "league": "La Liga",
+    "date": "2026-12-02T18:00:00Z",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "score_str": "0 - 4",
+    "goal_diff": 4,
+    "drama_raw": 28.79,
+    "drama_score": 21.61,
+    "domination_raw": 36.08,
+    "domination_score": 20.85,
+    "score": 20.8,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Real Sociedad - Real Madrid - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=rSTiw7oL40A",
+      "Tarih": "2026-12-02T22:49:31Z"
+    }
+  },
+  "5868237": {
+    "match_id": "5868237",
+    "league": "La Liga",
+    "date": "2026-12-02T20:30:00Z",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 40.35,
+    "drama_score": 30.28,
+    "domination_raw": 43.02,
+    "domination_score": 24.86,
+    "score": 30.3,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Barcelona - Atletico Madrid - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=YdOqGW23lcc",
+      "Tarih": "2026-12-02T22:48:19Z"
     }
   }
 }
