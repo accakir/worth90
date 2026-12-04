@@ -20705,5 +20705,24 @@
       "URL": "https://www.youtube.com/watch?v=IgdR84Bqsk4",
       "Tarih": "2026-12-03T23:20:12Z"
     }
+  },
+  "5904827": {
+    "match_id": "5904827",
+    "league": "Süper Lig",
+    "date": "2026-12-04T17:00:00.000Z",
+    "home": "Galatasaray",
+    "away": "Rizespor",
+    "score_str": "3 - 2",
+    "goal_diff": 1,
+    "drama_raw": 63.38,
+    "drama_score": 47.56,
+    "domination_raw": 60.67,
+    "domination_score": 35.06,
+    "score": 47.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Galatasaray - Rizespor' playlist'te bulunamadı."
+    }
   }
 }
