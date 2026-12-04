@@ -19155,7 +19155,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Göztepe - Trabzonspor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Göztepe - Trabzonspor | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=wNZuUJbEqS8",
+      "Tarih": "2026-12-01T16:48:37Z"
     }
   },
   "5904819": {
@@ -19174,7 +19178,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Beşiktaş - Galatasaray' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Beşiktaş - Galatasaray | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=Ql1__Gshc6c",
+      "Tarih": "2026-12-01T17:10:47Z"
     }
   },
   "5803002": {
@@ -20673,6 +20681,29 @@
       "Başlık": "Barcelona - Atletico Madrid - Maç Özeti - LaLiga 2026/27",
       "URL": "https://www.youtube.com/watch?v=YdOqGW23lcc",
       "Tarih": "2026-12-02T22:48:19Z"
+    }
+  },
+  "5795544": {
+    "match_id": "5795544",
+    "league": "Premier Lig",
+    "date": "2026-12-03T20:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 46.4,
+    "drama_score": 34.82,
+    "domination_raw": 20.96,
+    "domination_score": 12.11,
+    "score": 34.8,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Tottenham - Fulham | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=IgdR84Bqsk4",
+      "Tarih": "2026-12-03T23:20:12Z"
     }
   }
 }
