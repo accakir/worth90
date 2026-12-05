@@ -20724,5 +20724,93 @@
     "highlight": {
       "Durum": "❌ 'Galatasaray - Rizespor' playlist'te bulunamadı."
     }
+  },
+  "5868151": {
+    "match_id": "5868151",
+    "league": "La Liga",
+    "date": "2026-12-04T20:00:00Z",
+    "home": "Deportivo Alavés",
+    "away": "Espanyol",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 78.0,
+    "drama_score": 58.54,
+    "domination_raw": 55.77,
+    "domination_score": 32.22,
+    "score": 58.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Espanyol - Deportivo - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=kCeeXJqs-5w",
+      "Tarih": "2026-11-07T20:57:16Z"
+    }
+  },
+  "5749771": {
+    "match_id": "5749771",
+    "league": "Serie A",
+    "date": "2026-12-04T19:45:00Z",
+    "home": "Bologna",
+    "away": "Roma",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 67.99,
+    "drama_score": 51.02,
+    "domination_raw": 47.05,
+    "domination_score": 27.19,
+    "score": 51.0,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Bologna - Roma' playlist'te bulunamadı."
+    }
+  },
+  "5803016": {
+    "match_id": "5803016",
+    "league": "Ligue 1",
+    "date": "2026-12-04T19:45:00Z",
+    "home": "Toulouse",
+    "away": "Paris Saint-Germain",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 36.68,
+    "drama_score": 27.53,
+    "domination_raw": 23.75,
+    "domination_score": 13.73,
+    "score": 20.6,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Toulouse - Paris Saint-Germain | 13. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=xuR5SvPjRa0",
+      "Tarih": "2026-12-04T22:51:06Z"
+    }
+  },
+  "5881244": {
+    "match_id": "5881244",
+    "league": "Bundesliga",
+    "date": "2026-12-04T19:30:00Z",
+    "home": "Bayern München",
+    "away": "Paderborn",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 62.24,
+    "drama_score": 46.71,
+    "domination_raw": 47.97,
+    "domination_score": 27.72,
+    "score": 46.7,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Bayern Münih - Paderborn | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=omiHCLfzAhE",
+      "Tarih": "2026-12-04T22:46:49Z"
+    }
   }
 }
