@@ -21206,5 +21206,223 @@
       "URL": "https://www.youtube.com/watch?v=vZPNeKKfbVs",
       "Tarih": "2026-12-05T19:51:55Z"
     }
+  },
+  "5795553": {
+    "match_id": "5795553",
+    "league": "Premier Lig",
+    "date": "2026-12-05T17:30:00Z",
+    "home": "Nottingham Forest",
+    "away": "Brighton & Hove Albion",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 49.54,
+    "drama_score": 37.18,
+    "domination_raw": 49.17,
+    "domination_score": 28.41,
+    "score": 37.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Nottingham Forest - Brighton | 14. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=7VZiXUsd0Ks",
+      "Tarih": "2026-12-05T19:54:44Z"
+    }
+  },
+  "5795547": {
+    "match_id": "5795547",
+    "league": "Premier Lig",
+    "date": "2026-12-05T20:00:00Z",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 67.76,
+    "drama_score": 50.85,
+    "domination_raw": 47.88,
+    "domination_score": 27.67,
+    "score": 50.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Brentford - Manchester City | 14. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=ewkglidwEv4",
+      "Tarih": "2026-12-05T22:38:27Z"
+    }
+  },
+  "5868160": {
+    "match_id": "5868160",
+    "league": "La Liga",
+    "date": "2026-12-05T17:30:00Z",
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "score_str": "3 - 1",
+    "goal_diff": 2,
+    "drama_raw": 61.36,
+    "drama_score": 46.05,
+    "domination_raw": 43.47,
+    "domination_score": 25.12,
+    "score": 35.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Villarreal - Real Sociedad - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=k2MbMQPy8Bo",
+      "Tarih": "2026-12-05T19:56:05Z"
+    }
+  },
+  "5868154": {
+    "match_id": "5868154",
+    "league": "La Liga",
+    "date": "2026-12-05T20:00:00Z",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "score_str": "4 - 1",
+    "goal_diff": 3,
+    "drama_raw": 44.36,
+    "drama_score": 33.29,
+    "domination_raw": 80.99,
+    "domination_score": 46.8,
+    "score": 46.8,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Barcelona - Celta Vigo - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=fZ4zg0bjlSs",
+      "Tarih": "2026-12-05T22:32:16Z"
+    }
+  },
+  "5749773": {
+    "match_id": "5749773",
+    "league": "Serie A",
+    "date": "2026-12-05T17:00:00Z",
+    "home": "Frosinone",
+    "away": "Inter",
+    "score_str": "4 - 4",
+    "goal_diff": 0,
+    "drama_raw": 56.68,
+    "drama_score": 42.53,
+    "domination_raw": 77.5,
+    "domination_score": 44.79,
+    "score": 42.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(SEZONUN MAÇI) Frosinone - Inter - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=XBHIR-MGVd4",
+      "Tarih": "2026-12-05T19:09:01Z"
+    }
+  },
+  "5749778": {
+    "match_id": "5749778",
+    "league": "Serie A",
+    "date": "2026-12-05T19:45:00Z",
+    "home": "Napoli",
+    "away": "Lecce",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 70.28,
+    "drama_score": 52.74,
+    "domination_raw": 51.88,
+    "domination_score": 29.98,
+    "score": 52.7,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Napoli - Lecce - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=HGyqxV-DTIY",
+      "Tarih": "2026-12-05T21:48:47Z"
+    }
+  },
+  "5803009": {
+    "match_id": "5803009",
+    "league": "Ligue 1",
+    "date": "2026-12-05T19:45:00Z",
+    "home": "Lens",
+    "away": "Le Havre",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 36.23,
+    "drama_score": 27.19,
+    "domination_raw": 24.87,
+    "domination_score": 14.37,
+    "score": 27.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Lens - Le Havre' playlist'te bulunamadı."
+    }
+  },
+  "5803012": {
+    "match_id": "5803012",
+    "league": "Ligue 1",
+    "date": "2026-12-05T19:45:00Z",
+    "home": "Monaco",
+    "away": "Angers",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 60.0,
+    "drama_score": 45.03,
+    "domination_raw": 30.66,
+    "domination_score": 17.72,
+    "score": 45.0,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Monaco - Angers' playlist'te bulunamadı."
+    }
+  },
+  "5803013": {
+    "match_id": "5803013",
+    "league": "Ligue 1",
+    "date": "2026-12-05T19:45:00Z",
+    "home": "Paris FC",
+    "away": "Le Mans",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 28.58,
+    "drama_score": 21.45,
+    "domination_raw": 23.76,
+    "domination_score": 13.73,
+    "score": 21.4,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Paris Saint-Germain - Le Mans | 6. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=Z6C5zTsjR24",
+      "Tarih": "2026-10-10T21:25:55Z"
+    }
+  },
+  "5803015": {
+    "match_id": "5803015",
+    "league": "Ligue 1",
+    "date": "2026-12-05T19:45:00Z",
+    "home": "Strasbourg",
+    "away": "Lorient",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 41.45,
+    "drama_score": 31.11,
+    "domination_raw": 45.2,
+    "domination_score": 26.12,
+    "score": 28.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Strasbourg - Lorient' playlist'te bulunamadı."
+    }
   }
 }
