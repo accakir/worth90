@@ -21800,5 +21800,93 @@
       "URL": "https://www.youtube.com/watch?v=Necw6NkpV3c",
       "Tarih": "2026-12-06T19:15:29Z"
     }
+  },
+  "5868155": {
+    "match_id": "5868155",
+    "league": "La Liga",
+    "date": "2026-12-06T17:30:00Z",
+    "home": "Getafe",
+    "away": "Valencia",
+    "score_str": "0 - 3",
+    "goal_diff": 3,
+    "drama_raw": 34.28,
+    "drama_score": 25.73,
+    "domination_raw": 44.84,
+    "domination_score": 25.91,
+    "score": 25.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Getafe - Valencia - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=v4WoNBXaHzA",
+      "Tarih": "2026-12-06T20:08:16Z"
+    }
+  },
+  "5868153": {
+    "match_id": "5868153",
+    "league": "La Liga",
+    "date": "2026-12-06T20:00:00Z",
+    "home": "Atlético Madrid",
+    "away": "Real Betis",
+    "score_str": "5 - 6",
+    "goal_diff": 1,
+    "drama_raw": 89.32,
+    "drama_score": 67.03,
+    "domination_raw": 72.39,
+    "domination_score": 41.83,
+    "score": 67.0,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(TARİHİ MAÇIN ÖZETİ) Atletico Madrid - Real Betis - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=q420WqXuSYs",
+      "Tarih": "2026-12-06T22:40:44Z"
+    }
+  },
+  "5749770": {
+    "match_id": "5749770",
+    "league": "Serie A",
+    "date": "2026-12-06T19:45:00Z",
+    "home": "Milan",
+    "away": "Parma",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 60.66,
+    "drama_score": 45.53,
+    "domination_raw": 36.54,
+    "domination_score": 21.11,
+    "score": 45.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "AC Milan - Parma - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=womoQyJSfjw",
+      "Tarih": "2026-12-06T21:55:57Z"
+    }
+  },
+  "5803011": {
+    "match_id": "5803011",
+    "league": "Ligue 1",
+    "date": "2026-12-06T19:45:00Z",
+    "home": "Marseille",
+    "away": "Nice",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 70.45,
+    "drama_score": 52.87,
+    "domination_raw": 31.64,
+    "domination_score": 18.29,
+    "score": 52.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Marseille - Nice' playlist'te bulunamadı."
+    }
   }
 }
