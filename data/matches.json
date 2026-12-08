@@ -20722,7 +20722,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Galatasaray - Rizespor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Galatasaray - Çaykur Rizespor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=WXr3Tz3ki1o",
+      "Tarih": "2026-12-07T14:17:59Z"
     }
   },
   "5868151": {
@@ -21886,7 +21890,99 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Marseille - Nice' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Marsilya - Nice | 13. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=r3tH_4y1PcI",
+      "Tarih": "2026-12-07T07:45:18Z"
+    }
+  },
+  "5868159": {
+    "match_id": "5868159",
+    "league": "La Liga",
+    "date": "2026-12-07T20:00:00Z",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "score_str": "6 - 1",
+    "goal_diff": 5,
+    "drama_raw": 23.19,
+    "drama_score": 17.41,
+    "domination_raw": 42.46,
+    "domination_score": 24.54,
+    "score": 24.5,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(BOL GOLLÜ) Sevilla - Malaga - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=lg4FUgGxDSA",
+      "Tarih": "2026-12-07T22:11:39Z"
+    }
+  },
+  "5749779": {
+    "match_id": "5749779",
+    "league": "Serie A",
+    "date": "2026-12-07T17:30:00Z",
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 55.01,
+    "drama_score": 41.28,
+    "domination_raw": 54.92,
+    "domination_score": 31.74,
+    "score": 41.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Venezia - Sassuolo - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=KY1sMd6f1_o",
+      "Tarih": "2026-12-07T20:54:09Z"
+    }
+  },
+  "5749772": {
+    "match_id": "5749772",
+    "league": "Serie A",
+    "date": "2026-12-07T19:45:00Z",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "score_str": "3 - 1",
+    "goal_diff": 2,
+    "drama_raw": 57.46,
+    "drama_score": 43.12,
+    "domination_raw": 55.88,
+    "domination_score": 32.29,
+    "score": 37.7,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Fiorentina - Cagliari - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=mbEZfU7vdWs",
+      "Tarih": "2026-12-07T22:02:13Z"
+    }
+  },
+  "5904822": {
+    "match_id": "5904822",
+    "league": "Süper Lig",
+    "date": "2026-12-07T17:00:00Z",
+    "home": "Kasımpaşa",
+    "away": "Göztepe",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 57.48,
+    "drama_score": 43.14,
+    "domination_raw": 19.53,
+    "domination_score": 11.29,
+    "score": 43.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Kasımpaşa - Göztepe' playlist'te bulunamadı."
     }
   }
 }
