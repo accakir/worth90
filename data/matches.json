@@ -21665,7 +21665,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Erzurumspor FK - Kocaelispor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Erzurumspor FK - Kocaelispor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=2rn8jsrr0qI",
+      "Tarih": "2026-12-07T15:42:44Z"
     }
   },
   "5904828": {
@@ -21684,7 +21688,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Beşiktaş - Samsunspor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Beşiktaş - Samsunspor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=z6GIOJL7Jo8",
+      "Tarih": "2026-12-07T15:52:37Z"
     }
   },
   "5904825": {
@@ -21703,7 +21711,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Gençlerbirliği - Eyüpspor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Gençlerbirliği - Eyüpspor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=fK3SaAAEwHY",
+      "Tarih": "2026-12-07T15:49:35Z"
     }
   },
   "5904821": {
@@ -21722,7 +21734,11 @@
     "badge": "Uyutabilir",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Trabzonspor - Çorum FK' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Trabzonspor - Çorum FK | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=2tvaVTrc7NM",
+      "Tarih": "2026-12-07T15:58:28Z"
     }
   },
   "5803017": {
@@ -22202,6 +22218,44 @@
       "Başlık": "Şampiyonlar Ligi 6. Hafta | Napoli - Club Brugge (Özet)",
       "URL": "https://www.youtube.com/watch?v=zZyvH96jPFs",
       "Tarih": "2026-12-08T22:11:27Z"
+    }
+  },
+  "6106301": {
+    "match_id": "6106301",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-09T17:45:00.000Z",
+    "home": "Real Betis",
+    "away": "Como",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 43.82,
+    "drama_score": 32.88,
+    "domination_raw": 17.47,
+    "domination_score": 10.09,
+    "score": 32.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Real Betis - Como' playlist'te bulunamadı."
+    }
+  },
+  "6106395": {
+    "match_id": "6106395",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-09T17:45:00.000Z",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "score_str": "0 - 3",
+    "goal_diff": 3,
+    "drama_raw": 27.08,
+    "drama_score": 20.32,
+    "domination_raw": 40.99,
+    "domination_score": 23.69,
+    "score": 23.7,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Slovan Bratislava - Shakhtar Donetsk' playlist'te bulunamadı."
     }
   }
 }
