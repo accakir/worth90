@@ -21996,5 +21996,212 @@
     "highlight": {
       "Durum": "❌ 'Kasımpaşa - Göztepe' playlist'te bulunamadı."
     }
+  },
+  "6106419": {
+    "match_id": "6106419",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T17:45:00Z",
+    "home": "Viking",
+    "away": "Feyenoord",
+    "score_str": "3 - 2",
+    "goal_diff": 1,
+    "drama_raw": 48.81,
+    "drama_score": 36.63,
+    "domination_raw": 65.76,
+    "domination_score": 38.0,
+    "score": 36.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Viking - Feyenoord (Özet)",
+      "URL": "https://www.youtube.com/watch?v=mRaRBK9-6Wo",
+      "Tarih": "2026-12-08T20:09:11Z"
+    }
+  },
+  "6106329": {
+    "match_id": "6106329",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T17:45:00Z",
+    "home": "Villarreal",
+    "away": "Sabah FK",
+    "score_str": "4 - 2",
+    "goal_diff": 2,
+    "drama_raw": 82.35,
+    "drama_score": 61.8,
+    "domination_raw": 89.35,
+    "domination_score": 51.63,
+    "score": 56.7,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Villarreal - Sabah (Özet)",
+      "URL": "https://www.youtube.com/watch?v=3FupXBFExCg",
+      "Tarih": "2026-12-08T20:14:03Z"
+    }
+  },
+  "6106403": {
+    "match_id": "6106403",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "score_str": "3 - 3",
+    "goal_diff": 0,
+    "drama_raw": 74.98,
+    "drama_score": 56.27,
+    "domination_raw": 61.12,
+    "domination_score": 35.32,
+    "score": 56.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | AEK Atina - Galatasaray (Özet)",
+      "URL": "https://www.youtube.com/watch?v=u2dbWlBajl8",
+      "Tarih": "2026-12-08T22:58:29Z"
+    }
+  },
+  "6106282": {
+    "match_id": "6106282",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Aston Villa",
+    "away": "Paris Saint-Germain",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 66.45,
+    "drama_score": 49.87,
+    "domination_raw": 53.04,
+    "domination_score": 30.65,
+    "score": 49.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Aston Villa - Paris Saint Germain (Özet)",
+      "URL": "https://www.youtube.com/watch?v=Wf8YLg_VyAk",
+      "Tarih": "2026-12-08T22:26:47Z"
+    }
+  },
+  "6106262": {
+    "match_id": "6106262",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Barcelona",
+    "away": "Manchester City",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 69.65,
+    "drama_score": 52.27,
+    "domination_raw": 47.57,
+    "domination_score": 27.49,
+    "score": 52.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Barcelona - Manchester City (Özet)",
+      "URL": "https://www.youtube.com/watch?v=R3z-ecnigZU",
+      "Tarih": "2026-12-08T22:40:46Z"
+    }
+  },
+  "6106241": {
+    "match_id": "6106241",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Bayern München",
+    "away": "Slavia Prague",
+    "score_str": "3 - 5",
+    "goal_diff": 2,
+    "drama_raw": 47.14,
+    "drama_score": 35.38,
+    "domination_raw": 56.14,
+    "domination_score": 32.44,
+    "score": 33.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Bayern Münih - Slavia Prag (Özet)",
+      "URL": "https://www.youtube.com/watch?v=PTd42gme97g",
+      "Tarih": "2026-12-08T22:19:27Z"
+    }
+  },
+  "6106292": {
+    "match_id": "6106292",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Manchester United",
+    "away": "RB Leipzig",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 63.92,
+    "drama_score": 47.97,
+    "domination_raw": 51.38,
+    "domination_score": 29.69,
+    "score": 48.0,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Manchester United - Leipzig (Özet)",
+      "URL": "https://www.youtube.com/watch?v=-elsYztjit0",
+      "Tarih": "2026-12-08T22:14:06Z"
+    }
+  },
+  "6106275": {
+    "match_id": "6106275",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Roma",
+    "away": "Sporting CP",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 47.1,
+    "drama_score": 35.35,
+    "domination_raw": 21.85,
+    "domination_score": 12.63,
+    "score": 35.3,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Roma - Sporting (Özet)",
+      "URL": "https://www.youtube.com/watch?v=CAzAIPhXn88",
+      "Tarih": "2026-12-08T22:29:43Z"
+    }
+  },
+  "6106319": {
+    "match_id": "6106319",
+    "league": "Şampiyonlar Ligi",
+    "date": "2026-12-08T20:00:00Z",
+    "home": "Napoli",
+    "away": "Club Brugge",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 80.43,
+    "drama_score": 60.36,
+    "domination_raw": 57.75,
+    "domination_score": 33.37,
+    "score": 60.4,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Şampiyonlar Ligi 6. Hafta | Napoli - Club Brugge (Özet)",
+      "URL": "https://www.youtube.com/watch?v=zZyvH96jPFs",
+      "Tarih": "2026-12-08T22:11:27Z"
+    }
   }
 }
