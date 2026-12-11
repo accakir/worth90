@@ -22014,7 +22014,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Kasımpaşa - Göztepe' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Kasımpaşa - Göztepe | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=2xP2EMR1-vc",
+      "Tarih": "2026-12-07T19:48:22Z"
     }
   },
   "6106419": {
@@ -22429,6 +22433,392 @@
       "Başlık": "Şampiyonlar Ligi 6. Hafta | Stuttgart - Lille (Özet)",
       "URL": "https://www.youtube.com/watch?v=9R7H9wrcZFI",
       "Tarih": "2026-12-09T22:33:17Z"
+    }
+  },
+  "6112313": {
+    "match_id": "6112313",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Anderlecht",
+    "away": "Hoffenheim",
+    "score_str": "1 - 4",
+    "goal_diff": 3,
+    "drama_raw": 51.49,
+    "drama_score": 38.64,
+    "domination_raw": 72.45,
+    "domination_score": 41.86,
+    "score": 41.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Anderlecht - Hoffenheim (Özet)",
+      "URL": "https://www.youtube.com/watch?v=byeGTtM8iq4",
+      "Tarih": "2026-12-10T20:10:08Z"
+    }
+  },
+  "6112385": {
+    "match_id": "6112385",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Ararat Armenia",
+    "away": "NEC Nijmegen",
+    "score_str": "2 - 3",
+    "goal_diff": 1,
+    "drama_raw": 79.19,
+    "drama_score": 59.43,
+    "domination_raw": 77.4,
+    "domination_score": 44.72,
+    "score": 59.4,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Ararat Armenia - NEC Nijmegen' playlist'te bulunamadı."
+    }
+  },
+  "6112264": {
+    "match_id": "6112264",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "AZ Alkmaar",
+    "away": "Sturm Graz",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 48.43,
+    "drama_score": 36.35,
+    "domination_raw": 33.46,
+    "domination_score": 19.34,
+    "score": 36.3,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'AZ Alkmaar - Sturm Graz' playlist'te bulunamadı."
+    }
+  },
+  "6112362": {
+    "match_id": "6112362",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Hapoel Beer Sheva",
+    "away": "Juventus",
+    "score_str": "1 - 5",
+    "goal_diff": 4,
+    "drama_raw": 28.38,
+    "drama_score": 21.3,
+    "domination_raw": 57.38,
+    "domination_score": 33.16,
+    "score": 33.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Hapoel Beer Sheva - Juventus' playlist'te bulunamadı."
+    }
+  },
+  "6112340": {
+    "match_id": "6112340",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Jagiellonia Białystok",
+    "away": "Crystal Palace",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 41.76,
+    "drama_score": 31.34,
+    "domination_raw": 35.34,
+    "domination_score": 20.42,
+    "score": 31.3,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Jagiellonia - Crystal Palace (Özet)",
+      "URL": "https://www.youtube.com/watch?v=RsxNbgc3RvI",
+      "Tarih": "2026-12-10T20:18:40Z"
+    }
+  },
+  "6112276": {
+    "match_id": "6112276",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Marseille",
+    "away": "Celta Vigo",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 73.17,
+    "drama_score": 54.91,
+    "domination_raw": 53.27,
+    "domination_score": 30.78,
+    "score": 54.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Marsilya - Celta Vigo (Özet)",
+      "URL": "https://www.youtube.com/watch?v=VoF6vtxoAbw",
+      "Tarih": "2026-12-10T20:22:50Z"
+    }
+  },
+  "6112334": {
+    "match_id": "6112334",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "NK Celje",
+    "away": "Olympiacos",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 68.31,
+    "drama_score": 51.27,
+    "domination_raw": 37.76,
+    "domination_score": 21.82,
+    "score": 51.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Celje - Olympiakos (Özet)",
+      "URL": "https://www.youtube.com/watch?v=UDJAKEOk-Dk",
+      "Tarih": "2026-12-10T20:16:16Z"
+    }
+  },
+  "6112343": {
+    "match_id": "6112343",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Omonia Nicosia",
+    "away": "Celtic",
+    "score_str": "2 - 3",
+    "goal_diff": 1,
+    "drama_raw": 86.8,
+    "drama_score": 65.14,
+    "domination_raw": 70.94,
+    "domination_score": 40.99,
+    "score": 65.1,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Omonia - Celtic (Özet)",
+      "URL": "https://www.youtube.com/watch?v=Pl7Tnbi_FWg",
+      "Tarih": "2026-12-10T20:13:03Z"
+    }
+  },
+  "6112307": {
+    "match_id": "6112307",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T17:45:00Z",
+    "home": "Rennes",
+    "away": "Dinamo Zagreb",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 90.39,
+    "drama_score": 67.83,
+    "domination_raw": 74.35,
+    "domination_score": 42.96,
+    "score": 67.8,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Rennes - Dinamo Zagreb (Özet)",
+      "URL": "https://www.youtube.com/watch?v=HLnBmKWudFk",
+      "Tarih": "2026-12-10T20:26:34Z"
+    }
+  },
+  "6112256": {
+    "match_id": "6112256",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Milan",
+    "away": "Sunderland",
+    "score_str": "3 - 0",
+    "goal_diff": 3,
+    "drama_raw": 37.96,
+    "drama_score": 28.49,
+    "domination_raw": 40.85,
+    "domination_score": 23.61,
+    "score": 23.6,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Milan - Sunderland (Özet)",
+      "URL": "https://www.youtube.com/watch?v=M-37DeDBdvg",
+      "Tarih": "2026-12-10T22:41:04Z"
+    }
+  },
+  "6112327": {
+    "match_id": "6112327",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "AFC Bournemouth",
+    "away": "Viktoria Plzeň",
+    "score_str": "2 - 3",
+    "goal_diff": 1,
+    "drama_raw": 69.6,
+    "drama_score": 52.23,
+    "domination_raw": 60.01,
+    "domination_score": 34.68,
+    "score": 52.2,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Bournemouth - Viktoria Plzen (Özet)",
+      "URL": "https://www.youtube.com/watch?v=2lWK6axzoyY",
+      "Tarih": "2026-12-10T22:42:15Z"
+    }
+  },
+  "6112249": {
+    "match_id": "6112249",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Benfica",
+    "away": "OFI Crete",
+    "score_str": "6 - 1",
+    "goal_diff": 5,
+    "drama_raw": 31.2,
+    "drama_score": 23.41,
+    "domination_raw": 77.2,
+    "domination_score": 44.61,
+    "score": 44.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Benfica - OFI (Özet)",
+      "URL": "https://www.youtube.com/watch?v=UqpAWyeHlv4",
+      "Tarih": "2026-12-10T22:38:07Z"
+    }
+  },
+  "6112319": {
+    "match_id": "6112319",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Lech Poznań",
+    "away": "Ferencváros",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 59.34,
+    "drama_score": 44.53,
+    "domination_raw": 38.05,
+    "domination_score": 21.99,
+    "score": 44.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Lech Poznań - Ferencváros' playlist'te bulunamadı."
+    }
+  },
+  "6112381": {
+    "match_id": "6112381",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Levski Sofia",
+    "away": "Lillestrøm",
+    "score_str": "3 - 3",
+    "goal_diff": 0,
+    "drama_raw": 76.13,
+    "drama_score": 57.13,
+    "domination_raw": 64.04,
+    "domination_score": 37.01,
+    "score": 57.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Levski Sofia - Lillestrøm' playlist'te bulunamadı."
+    }
+  },
+  "6112259": {
+    "match_id": "6112259",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Lyon",
+    "away": "Union St.Gilloise",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 79.43,
+    "drama_score": 59.61,
+    "domination_raw": 56.59,
+    "domination_score": 32.7,
+    "score": 59.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Lyon - U.S Gilloise (Özet)",
+      "URL": "https://www.youtube.com/watch?v=pznLZtj6YBc",
+      "Tarih": "2026-12-10T22:37:34Z"
+    }
+  },
+  "6112273": {
+    "match_id": "6112273",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Real Sociedad",
+    "away": "Torreense",
+    "score_str": "3 - 2",
+    "goal_diff": 1,
+    "drama_raw": 74.8,
+    "drama_score": 56.14,
+    "domination_raw": 67.86,
+    "domination_score": 39.21,
+    "score": 56.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Real Sociedad - Torreense' playlist'te bulunamadı."
+    }
+  },
+  "6112295": {
+    "match_id": "6112295",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:00:00Z",
+    "home": "Salzburg",
+    "away": "Sparta Prague",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 45.96,
+    "drama_score": 34.49,
+    "domination_raw": 20.3,
+    "domination_score": 11.73,
+    "score": 34.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Salzburg - Sparta Prague' playlist'te bulunamadı."
+    }
+  },
+  "6112245": {
+    "match_id": "6112245",
+    "league": "Avrupa Ligi",
+    "date": "2026-12-10T20:15:00Z",
+    "home": "Bayer Leverkusen",
+    "away": "Beşiktaş",
+    "score_str": "4 - 0",
+    "goal_diff": 4,
+    "drama_raw": 36.7,
+    "drama_score": 27.54,
+    "domination_raw": 45.64,
+    "domination_score": 26.38,
+    "score": 26.4,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "TRT_SPOR",
+      "Başlık": "Avrupa Ligi 6. Hafta | Leverkusen - Beşiktaş (Özet)",
+      "URL": "https://www.youtube.com/watch?v=tIL92P9cRHo",
+      "Tarih": "2026-12-10T22:43:08Z"
     }
   }
 }
