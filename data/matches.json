@@ -22837,7 +22837,11 @@
     "badge": "Uyutabilir",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Elche - Sevilla' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(GOL İÇERMEZ) Elche - Sevilla - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=FInRa6iObNs",
+      "Tarih": "2026-12-12T07:42:33Z"
     }
   },
   "5749789": {
@@ -22898,7 +22902,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Auxerre - Toulouse' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Auxerre - Toulouse | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=-k6pQrk7lhc",
+      "Tarih": "2026-12-12T15:13:23Z"
     }
   },
   "5881254": {
@@ -22918,6 +22926,411 @@
     "boxed": false,
     "highlight": {
       "Durum": "❌ 'Hamburger SV - Schalke 04' playlist'te bulunamadı."
+    }
+  },
+  "5795559": {
+    "match_id": "5795559",
+    "league": "Premier Lig",
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Fulham",
+    "away": "Brentford",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 44.7,
+    "drama_score": 33.54,
+    "domination_raw": 46.12,
+    "domination_score": 26.65,
+    "score": 30.1,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Fulham - Brentford | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=NcUz2wisxRE",
+      "Tarih": "2026-12-12T17:42:07Z"
+    }
+  },
+  "5795561": {
+    "match_id": "5795561",
+    "league": "Premier Lig",
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Ipswich Town",
+    "away": "Newcastle United",
+    "score_str": "0 - 3",
+    "goal_diff": 3,
+    "drama_raw": 21.89,
+    "drama_score": 16.43,
+    "domination_raw": 20.3,
+    "domination_score": 11.73,
+    "score": 11.7,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Ipswich Town - Newcastle | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=_o3dCAR1dFY",
+      "Tarih": "2026-12-12T18:30:17Z"
+    }
+  },
+  "5795562": {
+    "match_id": "5795562",
+    "league": "Premier Lig",
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 44.7,
+    "drama_score": 33.54,
+    "domination_raw": 32.97,
+    "domination_score": 19.05,
+    "score": 33.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Liverpool - Leeds United | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=WoTnEBEPvZY",
+      "Tarih": "2026-12-12T17:29:41Z"
+    }
+  },
+  "5795563": {
+    "match_id": "5795563",
+    "league": "Premier Lig",
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "score_str": "3 - 3",
+    "goal_diff": 0,
+    "drama_raw": 63.02,
+    "drama_score": 47.3,
+    "domination_raw": 52.22,
+    "domination_score": 30.17,
+    "score": 47.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Manchester City - Chelsea | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=6t1cAKoKSwA",
+      "Tarih": "2026-12-12T20:13:43Z"
+    }
+  },
+  "5868166": {
+    "match_id": "5868166",
+    "league": "La Liga",
+    "date": "2026-12-12T13:00:00.000Z",
+    "home": "Levante",
+    "away": "Deportivo Alavés",
+    "score_str": "3 - 3",
+    "goal_diff": 0,
+    "drama_raw": 88.76,
+    "drama_score": 66.61,
+    "domination_raw": 77.52,
+    "domination_score": 44.8,
+    "score": 66.6,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(GOL ŞÖLENİ) Levante - Alaves - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=QAFMBYN19WE",
+      "Tarih": "2026-12-12T16:28:33Z"
+    }
+  },
+  "5868170": {
+    "match_id": "5868170",
+    "league": "La Liga",
+    "date": "2026-12-12T15:15:00.000Z",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 60.56,
+    "drama_score": 45.45,
+    "domination_raw": 61.8,
+    "domination_score": 35.71,
+    "score": 40.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Villarreal - Rayo Vallecano' playlist'te bulunamadı."
+    }
+  },
+  "5868167": {
+    "match_id": "5868167",
+    "league": "La Liga",
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Málaga",
+    "away": "Barcelona",
+    "score_str": "0 - 6",
+    "goal_diff": 6,
+    "drama_raw": 39.89,
+    "drama_score": 29.93,
+    "domination_raw": 68.39,
+    "domination_score": 39.52,
+    "score": 39.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Malaga - Barcelona - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=-vkt2wTgERI",
+      "Tarih": "2026-12-12T19:51:29Z"
+    }
+  },
+  "5749781": {
+    "match_id": "5749781",
+    "league": "Serie A",
+    "date": "2026-12-12T14:00:00.000Z",
+    "home": "Cagliari",
+    "away": "Venezia",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 26.8,
+    "drama_score": 20.11,
+    "domination_raw": 21.83,
+    "domination_score": 12.62,
+    "score": 20.1,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Cagliari - Venezia - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=raqHc1etU5M",
+      "Tarih": "2026-12-12T16:31:02Z"
+    }
+  },
+  "5749786": {
+    "match_id": "5749786",
+    "league": "Serie A",
+    "date": "2026-12-12T17:00:00.000Z",
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 36.88,
+    "drama_score": 27.68,
+    "domination_raw": 13.14,
+    "domination_score": 7.59,
+    "score": 27.7,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Lecce - Sassuolo - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=9mbBzbYAQfk",
+      "Tarih": "2026-12-12T19:37:26Z"
+    }
+  },
+  "5749782": {
+    "match_id": "5749782",
+    "league": "Serie A",
+    "date": "2026-12-12T19:45:00.000Z",
+    "home": "Como",
+    "away": "Bologna",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 62.76,
+    "drama_score": 47.1,
+    "domination_raw": 56.36,
+    "domination_score": 32.57,
+    "score": 47.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Como - Bologna' playlist'te bulunamadı."
+    }
+  },
+  "5904838": {
+    "match_id": "5904838",
+    "league": "Süper Lig",
+    "date": "2026-12-12T10:30:00.000Z",
+    "home": "Erzurumspor FK",
+    "away": "Kasımpaşa",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 60.52,
+    "drama_score": 45.42,
+    "domination_raw": 37.03,
+    "domination_score": 21.4,
+    "score": 45.4,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Erzurumspor FK - Kasımpaşa' playlist'te bulunamadı."
+    }
+  },
+  "5904832": {
+    "match_id": "5904832",
+    "league": "Süper Lig",
+    "date": "2026-12-12T13:00:00.000Z",
+    "home": "Alanyaspor",
+    "away": "Samsunspor",
+    "score_str": "1 - 2",
+    "goal_diff": 1,
+    "drama_raw": 54.66,
+    "drama_score": 41.02,
+    "domination_raw": 45.68,
+    "domination_score": 26.4,
+    "score": 41.0,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Alanyaspor - Samsunspor' playlist'te bulunamadı."
+    }
+  },
+  "5904831": {
+    "match_id": "5904831",
+    "league": "Süper Lig",
+    "date": "2026-12-12T16:00:00.000Z",
+    "home": "Eyüpspor",
+    "away": "Galatasaray",
+    "score_str": "0 - 4",
+    "goal_diff": 4,
+    "drama_raw": 26.55,
+    "drama_score": 19.93,
+    "domination_raw": 50.57,
+    "domination_score": 29.22,
+    "score": 29.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Eyüpspor - Galatasaray' playlist'te bulunamadı."
+    }
+  },
+  "5803024": {
+    "match_id": "5803024",
+    "league": "Ligue 1",
+    "date": "2026-12-12T16:15:00.000Z",
+    "home": "Paris Saint-Germain",
+    "away": "Paris FC",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 41.95,
+    "drama_score": 31.48,
+    "domination_raw": 51.97,
+    "domination_score": 30.03,
+    "score": 30.8,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Paris Saint-Germain - Paris FC | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=e5h9DvcuQYU",
+      "Tarih": "2026-12-12T18:36:26Z"
+    }
+  },
+  "5881253": {
+    "match_id": "5881253",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "1. FC Köln",
+    "away": "RB Leipzig",
+    "score_str": "4 - 1",
+    "goal_diff": 3,
+    "drama_raw": 44.5,
+    "drama_score": 33.4,
+    "domination_raw": 67.64,
+    "domination_score": 39.09,
+    "score": 39.1,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ '1. FC Köln - RB Leipzig' playlist'te bulunamadı."
+    }
+  },
+  "5881252": {
+    "match_id": "5881252",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "Augsburg",
+    "score_str": "4 - 2",
+    "goal_diff": 2,
+    "drama_raw": 49.54,
+    "drama_score": 37.18,
+    "domination_raw": 62.18,
+    "domination_score": 35.93,
+    "score": 36.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Borussia Dortmund - Augsburg | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=-DvyKzTx6W0",
+      "Tarih": "2026-12-12T17:31:22Z"
+    }
+  },
+  "5881257": {
+    "match_id": "5881257",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "Paderborn",
+    "away": "Elversberg",
+    "score_str": "1 - 4",
+    "goal_diff": 3,
+    "drama_raw": 35.0,
+    "drama_score": 26.26,
+    "domination_raw": 51.88,
+    "domination_score": 29.98,
+    "score": 30.0,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Paderborn - Elversberg' playlist'te bulunamadı."
+    }
+  },
+  "5881258": {
+    "match_id": "5881258",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "VfB Stuttgart",
+    "away": "Union Berlin",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 52.99,
+    "drama_score": 39.76,
+    "domination_raw": 47.96,
+    "domination_score": 27.71,
+    "score": 39.8,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'VfB Stuttgart - Union Berlin' playlist'te bulunamadı."
+    }
+  },
+  "5881251": {
+    "match_id": "5881251",
+    "league": "Bundesliga",
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Borussia Mönchengladbach",
+    "away": "Eintracht Frankfurt",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 53.06,
+    "drama_score": 39.82,
+    "domination_raw": 70.98,
+    "domination_score": 41.02,
+    "score": 39.8,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Borussia Dortmund - Eintracht Frankfurt | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=irE4MbSov5w",
+      "Tarih": "2026-10-24T19:16:02Z"
     }
   }
 }
