@@ -23147,7 +23147,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Como - Bologna' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Como - Bologna - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=Jau5IOXP3Hk",
+      "Tarih": "2026-12-12T22:06:08Z"
     }
   },
   "5904838": {
@@ -23331,6 +23335,121 @@
       "Başlık": "Borussia Dortmund - Eintracht Frankfurt | Bundesliga 2026/27",
       "URL": "https://www.youtube.com/watch?v=irE4MbSov5w",
       "Tarih": "2026-10-24T19:16:02Z"
+    }
+  },
+  "5868162": {
+    "match_id": "5868162",
+    "league": "La Liga",
+    "date": "2026-12-12T20:00:00Z",
+    "home": "Real Betis",
+    "away": "Racing Santander",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 62.53,
+    "drama_score": 46.93,
+    "domination_raw": 43.43,
+    "domination_score": 25.1,
+    "score": 46.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Racing - Real Sociedad - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=2As1QnbzSZ8",
+      "Tarih": "2026-11-22T17:40:05Z"
+    }
+  },
+  "5803018": {
+    "match_id": "5803018",
+    "league": "Ligue 1",
+    "date": "2026-12-12T19:45:00Z",
+    "home": "Angers",
+    "away": "Strasbourg",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 53.67,
+    "drama_score": 40.28,
+    "domination_raw": 15.32,
+    "domination_score": 8.85,
+    "score": 40.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Angers - Strasbourg | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=riTBm7y7PQg",
+      "Tarih": "2026-12-13T09:08:37Z"
+    }
+  },
+  "5803020": {
+    "match_id": "5803020",
+    "league": "Ligue 1",
+    "date": "2026-12-12T19:45:00Z",
+    "home": "Brest",
+    "away": "Troyes",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 72.43,
+    "drama_score": 54.36,
+    "domination_raw": 44.11,
+    "domination_score": 25.49,
+    "score": 54.4,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Brest - Troyes | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=RwXTdP-9ZWs",
+      "Tarih": "2026-12-13T09:12:28Z"
+    }
+  },
+  "5803021": {
+    "match_id": "5803021",
+    "league": "Ligue 1",
+    "date": "2026-12-12T19:45:00Z",
+    "home": "Le Havre",
+    "away": "Le Mans",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 40.35,
+    "drama_score": 30.28,
+    "domination_raw": 22.25,
+    "domination_score": 12.86,
+    "score": 21.6,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Le Havre - Le Mans | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=BMLd_DP3sgo",
+      "Tarih": "2026-12-13T09:10:56Z"
+    }
+  },
+  "5803023": {
+    "match_id": "5803023",
+    "league": "Ligue 1",
+    "date": "2026-12-12T19:45:00Z",
+    "home": "Nice",
+    "away": "Lens",
+    "score_str": "1 - 2",
+    "goal_diff": 1,
+    "drama_raw": 50.76,
+    "drama_score": 38.09,
+    "domination_raw": 45.52,
+    "domination_score": 26.31,
+    "score": 38.1,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Nice - Lens | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "URL": "https://www.youtube.com/watch?v=0zCdW0jZ5D0",
+      "Tarih": "2026-12-13T09:06:20Z"
     }
   }
 }
