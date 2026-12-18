@@ -24131,5 +24131,66 @@
       "URL": "https://www.youtube.com/watch?v=Y0THacKL1t0",
       "Tarih": "2026-12-15T12:52:32Z"
     }
+  },
+  "5749794": {
+    "match_id": "5749794",
+    "league": "Serie A",
+    "date": "2026-12-18T17:30:00.000Z",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "score_str": "2 - 6",
+    "goal_diff": 4,
+    "drama_raw": 52.06,
+    "drama_score": 39.07,
+    "domination_raw": 77.03,
+    "domination_score": 44.51,
+    "score": 44.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "(GOL ZİYAFETİ) Frosinone - Lazio - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=xNyPIGCPNvk",
+      "Tarih": "2026-12-18T19:41:30Z"
+    }
+  },
+  "5904842": {
+    "match_id": "5904842",
+    "league": "Süper Lig",
+    "date": "2026-12-18T17:00:00.000Z",
+    "home": "Amed Sportif",
+    "away": "Göztepe",
+    "score_str": "3 - 0",
+    "goal_diff": 3,
+    "drama_raw": 43.24,
+    "drama_score": 32.45,
+    "domination_raw": 44.43,
+    "domination_score": 25.67,
+    "score": 25.7,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Amed Sportif - Göztepe' playlist'te bulunamadı."
+    }
+  },
+  "5904840": {
+    "match_id": "5904840",
+    "league": "Süper Lig",
+    "date": "2026-12-18T17:00:00.000Z",
+    "home": "Kasımpaşa",
+    "away": "Fenerbahçe",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 40.06,
+    "drama_score": 30.06,
+    "domination_raw": 50.44,
+    "domination_score": 29.15,
+    "score": 30.1,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Kasımpaşa - Fenerbahçe' playlist'te bulunamadı."
+    }
   }
 }
