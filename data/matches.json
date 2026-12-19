@@ -24238,5 +24238,108 @@
       "URL": "https://www.youtube.com/watch?v=Dk3HkY1G7AA",
       "Tarih": "2026-12-18T21:34:16Z"
     }
+  },
+  "5795567": {
+    "match_id": "5795567",
+    "league": "Premier Lig",
+    "date": "2026-12-19T12:30:00.000Z",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "score_str": "1 - 4",
+    "goal_diff": 3,
+    "drama_raw": 68.14,
+    "drama_score": 51.13,
+    "domination_raw": 69.13,
+    "domination_score": 39.95,
+    "score": 39.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Brentford - Newcastle | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=swAOzeCnSRI",
+      "Tarih": "2026-12-19T15:05:17Z"
+    }
+  },
+  "5868179": {
+    "match_id": "5868179",
+    "league": "La Liga",
+    "date": "2026-12-19T13:00:00.000Z",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "score_str": "4 - 0",
+    "goal_diff": 4,
+    "drama_raw": 21.1,
+    "drama_score": 15.84,
+    "domination_raw": 41.1,
+    "domination_score": 23.75,
+    "score": 23.8,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Sevilla - Racing - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=fKji2ijl8tw",
+      "Tarih": "2026-12-19T15:29:16Z"
+    }
+  },
+  "5749797": {
+    "match_id": "5749797",
+    "league": "Serie A",
+    "date": "2026-12-19T14:00:00.000Z",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "score_str": "4 - 1",
+    "goal_diff": 3,
+    "drama_raw": 51.52,
+    "drama_score": 38.66,
+    "domination_raw": 44.99,
+    "domination_score": 26.0,
+    "score": 26.0,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Sassuolo - Parma' playlist'te bulunamadı."
+    }
+  },
+  "5904844": {
+    "match_id": "5904844",
+    "league": "Süper Lig",
+    "date": "2026-12-19T10:30:00.000Z",
+    "home": "Konyaspor",
+    "away": "Eyüpspor",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 36.05,
+    "drama_score": 27.06,
+    "domination_raw": 7.69,
+    "domination_score": 4.44,
+    "score": 27.1,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Konyaspor - Eyüpspor' playlist'te bulunamadı."
+    }
+  },
+  "5904841": {
+    "match_id": "5904841",
+    "league": "Süper Lig",
+    "date": "2026-12-19T13:00:00.000Z",
+    "home": "Başakşehir",
+    "away": "Erzurumspor FK",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 47.79,
+    "drama_score": 35.86,
+    "domination_raw": 18.79,
+    "domination_score": 10.86,
+    "score": 35.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Başakşehir - Erzurumspor FK' playlist'te bulunamadı."
+    }
   }
 }
