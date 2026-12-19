@@ -24192,5 +24192,51 @@
     "highlight": {
       "Durum": "❌ 'Kasımpaşa - Fenerbahçe' playlist'te bulunamadı."
     }
+  },
+  "5749796": {
+    "match_id": "5749796",
+    "league": "Serie A",
+    "date": "2026-12-18T19:45:00Z",
+    "home": "Lecce",
+    "away": "Inter",
+    "score_str": "1 - 5",
+    "goal_diff": 4,
+    "drama_raw": 49.44,
+    "drama_score": 37.1,
+    "domination_raw": 76.72,
+    "domination_score": 44.33,
+    "score": 44.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Lecce - Inter - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=BZdOuvncLBY",
+      "Tarih": "2026-12-18T22:08:51Z"
+    }
+  },
+  "5881262": {
+    "match_id": "5881262",
+    "league": "Bundesliga",
+    "date": "2026-12-18T19:30:00Z",
+    "home": "Bayern München",
+    "away": "Werder Bremen",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 36.32,
+    "drama_score": 27.26,
+    "domination_raw": 45.92,
+    "domination_score": 26.54,
+    "score": 26.9,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Bayern Münih - Werder Bremen | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=Dk3HkY1G7AA",
+      "Tarih": "2026-12-18T21:34:16Z"
+    }
   }
 }
