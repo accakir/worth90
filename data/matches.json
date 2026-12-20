@@ -24628,5 +24628,51 @@
       "URL": "https://www.youtube.com/watch?v=-egK7PElpvQ",
       "Tarih": "2026-12-19T19:43:28Z"
     }
+  },
+  "5868175": {
+    "match_id": "5868175",
+    "league": "La Liga",
+    "date": "2026-12-19T20:00:00Z",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "score_str": "3 - 0",
+    "goal_diff": 3,
+    "drama_raw": 55.68,
+    "drama_score": 41.79,
+    "domination_raw": 73.98,
+    "domination_score": 42.75,
+    "score": 42.8,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "BARCELONA ŞOV! - Barcelona - Real Sociedad - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=7D4q_5Zx0CE",
+      "Tarih": "2026-12-19T22:30:35Z"
+    }
+  },
+  "5749791": {
+    "match_id": "5749791",
+    "league": "Serie A",
+    "date": "2026-12-19T19:45:00Z",
+    "home": "Roma",
+    "away": "Juventus",
+    "score_str": "0 - 3",
+    "goal_diff": 3,
+    "drama_raw": 36.35,
+    "drama_score": 27.28,
+    "domination_raw": 37.59,
+    "domination_score": 21.72,
+    "score": 21.7,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Roma - Juventus - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=e9EFaH6eziw",
+      "Tarih": "2026-12-19T21:54:49Z"
+    }
   }
 }
