@@ -24888,5 +24888,223 @@
     "highlight": {
       "Durum": "❌ 'Freiburg - VfB Stuttgart' playlist'te bulunamadı."
     }
+  },
+  "5795566": {
+    "match_id": "5795566",
+    "league": "Premier Lig",
+    "date": "2026-12-20T16:30:00Z",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "score_str": "3 - 2",
+    "goal_diff": 1,
+    "drama_raw": 61.61,
+    "drama_score": 46.24,
+    "domination_raw": 56.15,
+    "domination_score": 32.45,
+    "score": 46.2,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Arsenal - Manchester United | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=vpHAeYmJoF8",
+      "Tarih": "2026-12-20T19:28:06Z"
+    }
+  },
+  "5868173": {
+    "match_id": "5868173",
+    "league": "La Liga",
+    "date": "2026-12-20T15:15:00Z",
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 56.05,
+    "drama_score": 42.07,
+    "domination_raw": 26.33,
+    "domination_score": 15.21,
+    "score": 28.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Celta Vigo - Atletico Madrid - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=CYCktGmmu9Q",
+      "Tarih": "2026-12-20T17:40:09Z"
+    }
+  },
+  "5868171": {
+    "match_id": "5868171",
+    "league": "La Liga",
+    "date": "2026-12-20T17:30:00Z",
+    "home": "Deportivo Alavés",
+    "away": "Elche",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 18.41,
+    "drama_score": 13.81,
+    "domination_raw": 30.26,
+    "domination_score": 17.49,
+    "score": 15.7,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Deportivo Alavés - Elche' playlist'te bulunamadı."
+    }
+  },
+  "5868176": {
+    "match_id": "5868176",
+    "league": "La Liga",
+    "date": "2026-12-20T17:30:00Z",
+    "home": "Getafe",
+    "away": "Levante",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 44.64,
+    "drama_score": 33.5,
+    "domination_raw": 16.2,
+    "domination_score": 9.36,
+    "score": 33.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Getafe - Levante - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=YxyaHAcpf1c",
+      "Tarih": "2026-12-20T20:04:38Z"
+    }
+  },
+  "5868174": {
+    "match_id": "5868174",
+    "league": "La Liga",
+    "date": "2026-12-20T20:00:00Z",
+    "home": "Deportivo A Coruña",
+    "away": "Real Madrid",
+    "score_str": "0 - 3",
+    "goal_diff": 3,
+    "drama_raw": 24.17,
+    "drama_score": 18.14,
+    "domination_raw": 52.24,
+    "domination_score": 30.19,
+    "score": 30.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Deportivo - Real Madrid - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=MN2lPTWcggg",
+      "Tarih": "2026-12-20T22:21:53Z"
+    }
+  },
+  "5749795": {
+    "match_id": "5749795",
+    "league": "Serie A",
+    "date": "2026-12-20T17:00:00Z",
+    "home": "Genoa",
+    "away": "Udinese",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 21.66,
+    "drama_score": 16.26,
+    "domination_raw": 24.11,
+    "domination_score": 13.93,
+    "score": 15.1,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Genoa - Udinese - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=qWAAVKbUIlY",
+      "Tarih": "2026-12-20T21:13:15Z"
+    }
+  },
+  "5749792": {
+    "match_id": "5749792",
+    "league": "Serie A",
+    "date": "2026-12-20T19:45:00Z",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 63.13,
+    "drama_score": 47.38,
+    "domination_raw": 46.67,
+    "domination_score": 26.97,
+    "score": 47.4,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Atalanta - Napoli - Maç Özeti - Serie A 2026/27",
+      "URL": "https://www.youtube.com/watch?v=OwM4vF4KGRs",
+      "Tarih": "2026-12-20T22:02:16Z"
+    }
+  },
+  "5904846": {
+    "match_id": "5904846",
+    "league": "Süper Lig",
+    "date": "2026-12-20T16:00:00Z",
+    "home": "Beşiktaş",
+    "away": "Rizespor",
+    "score_str": "3 - 0",
+    "goal_diff": 3,
+    "drama_raw": 43.63,
+    "drama_score": 32.74,
+    "domination_raw": 51.01,
+    "domination_score": 29.48,
+    "score": 29.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Beşiktaş - Rizespor' playlist'te bulunamadı."
+    }
+  },
+  "5881268": {
+    "match_id": "5881268",
+    "league": "Bundesliga",
+    "date": "2026-12-20T16:30:00Z",
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "score_str": "1 - 5",
+    "goal_diff": 4,
+    "drama_raw": 38.17,
+    "drama_score": 28.65,
+    "domination_raw": 73.75,
+    "domination_score": 42.62,
+    "score": 42.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Union Berlin - Hoffenheim' playlist'te bulunamadı."
+    }
+  },
+  "5881267": {
+    "match_id": "5881267",
+    "league": "Bundesliga",
+    "date": "2026-12-20T18:30:00Z",
+    "home": "Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 67.0,
+    "drama_score": 50.28,
+    "domination_raw": 41.19,
+    "domination_score": 23.8,
+    "score": 50.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Schalke 04 - Borussia Mönchengladbach | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=iRMSMLzCYGU",
+      "Tarih": "2026-12-20T20:40:26Z"
+    }
   }
 }
