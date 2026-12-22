@@ -24171,7 +24171,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Amed Sportif - Göztepe' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Amed SF - Göztepe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=v_hyJUOou6k",
+      "Tarih": "2026-12-21T15:59:33Z"
     }
   },
   "5904840": {
@@ -24190,7 +24194,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Kasımpaşa - Fenerbahçe' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Kasımpaşa - Fenerbahçe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=jWPU5BmIiD0",
+      "Tarih": "2026-12-21T14:39:01Z"
     }
   },
   "5749796": {
@@ -24542,7 +24550,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Augsburg - Paderborn' playlist'te bulunamadı."
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Augsburg - Paderborn | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=d_QrIbyFI4A",
+      "Tarih": "2026-12-21T14:56:58Z"
     }
   },
   "5881261": {
@@ -24580,7 +24592,11 @@
     "badge": "İdare Eder",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Elversberg - Hamburger SV' playlist'te bulunamadı."
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Elversberg - Hamburg | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=ySGB2dgLePs",
+      "Tarih": "2026-12-21T15:16:22Z"
     }
   },
   "5881265": {
@@ -25081,7 +25097,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Union Berlin - Hoffenheim' playlist'te bulunamadı."
+      "Durum": "⚡ MUHTEMEL EŞLEŞME",
+      "Kanal": "S_SPORT",
+      "Başlık": "Union Berlin - Hoffenheim | Bundesliga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=rW4ezPU9DlQ",
+      "Tarih": "2026-12-21T15:32:14Z"
     }
   },
   "5881267": {
@@ -25105,6 +25125,71 @@
       "Başlık": "Schalke 04 - Borussia Mönchengladbach | Bundesliga 2026/27",
       "URL": "https://www.youtube.com/watch?v=iRMSMLzCYGU",
       "Tarih": "2026-12-20T20:40:26Z"
+    }
+  },
+  "5795569": {
+    "match_id": "5795569",
+    "league": "Premier Lig",
+    "date": "2026-12-21T20:00:00Z",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 40.06,
+    "drama_score": 30.06,
+    "domination_raw": 38.09,
+    "domination_score": 22.01,
+    "score": 26.0,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Chelsea - Aston Villa | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=dvUFs4HhbY4",
+      "Tarih": "2026-12-21T23:40:48Z"
+    }
+  },
+  "5868172": {
+    "match_id": "5868172",
+    "league": "La Liga",
+    "date": "2026-12-21T20:00:00.000Z",
+    "home": "Athletic Club",
+    "away": "Real Betis",
+    "score_str": "2 - 1",
+    "goal_diff": 1,
+    "drama_raw": 80.01,
+    "drama_score": 60.05,
+    "domination_raw": 63.46,
+    "domination_score": 36.67,
+    "score": 60.0,
+    "badge": "Tatmin Edici",
+    "boxed": true,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "S_SPORT",
+      "Başlık": "Athletic Bilbao - Real Betis - Maç Özeti - LaLiga 2026/27",
+      "URL": "https://www.youtube.com/watch?v=tKxVUdhAvfU",
+      "Tarih": "2026-12-21T22:51:12Z"
+    }
+  },
+  "5904839": {
+    "match_id": "5904839",
+    "league": "Süper Lig",
+    "date": "2026-12-21T17:00:00Z",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "score_str": "0 - 1",
+    "goal_diff": 1,
+    "drama_raw": 65.66,
+    "drama_score": 49.28,
+    "domination_raw": 23.86,
+    "domination_score": 13.79,
+    "score": 49.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "❌ 'Trabzonspor - Kocaelispor' playlist'te bulunamadı."
     }
   }
 }
