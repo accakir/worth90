@@ -25213,7 +25213,11 @@
     "badge": "İyi Maç",
     "boxed": false,
     "highlight": {
-      "Durum": "❌ 'Trabzonspor - Kocaelispor' playlist'te bulunamadı."
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Trabzonspor - Kocaelispor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=pJHNTiY2zJU",
+      "Tarih": "2026-12-23T07:21:54Z"
     }
   }
 }
