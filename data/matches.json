@@ -25219,5 +25219,143 @@
       "URL": "https://www.youtube.com/watch?v=pJHNTiY2zJU",
       "Tarih": "2026-12-23T07:21:54Z"
     }
+  },
+  "5795575": {
+    "match_id": "5795575",
+    "league": "Premier Lig",
+    "date": "2026-12-26T12:30:00.000Z",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 39.84,
+    "drama_score": 29.9,
+    "domination_raw": 31.2,
+    "domination_score": 18.03,
+    "score": 24.0,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Aston Villa - Leeds United | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=ZQvalA27sKs",
+      "Tarih": "2026-12-26T15:13:49Z"
+    }
+  },
+  "5795578": {
+    "match_id": "5795578",
+    "league": "Premier Lig",
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Everton",
+    "away": "Sunderland",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 40.77,
+    "drama_score": 30.59,
+    "domination_raw": 41.26,
+    "domination_score": 23.84,
+    "score": 27.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Everton - Sunderland  | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=O3Y2HyFY46g",
+      "Tarih": "2026-12-26T18:07:34Z"
+    }
+  },
+  "5795579": {
+    "match_id": "5795579",
+    "league": "Premier Lig",
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Fulham",
+    "away": "Brighton & Hove Albion",
+    "score_str": "0 - 4",
+    "goal_diff": 4,
+    "drama_raw": 29.35,
+    "drama_score": 22.02,
+    "domination_raw": 40.35,
+    "domination_score": 23.32,
+    "score": 23.3,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Fulham - Brighton | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=gBLfsHLIyo4",
+      "Tarih": "2026-12-26T17:29:13Z"
+    }
+  },
+  "5795581": {
+    "match_id": "5795581",
+    "league": "Premier Lig",
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Ipswich Town",
+    "away": "Brentford",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 39.41,
+    "drama_score": 29.58,
+    "domination_raw": 27.86,
+    "domination_score": 16.1,
+    "score": 29.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Ipswich Town - Brentford | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=00bl_i1t9Bw",
+      "Tarih": "2026-12-26T18:00:58Z"
+    }
+  },
+  "5795584": {
+    "match_id": "5795584",
+    "league": "Premier Lig",
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Tottenham Hotspur",
+    "away": "AFC Bournemouth",
+    "score_str": "1 - 0",
+    "goal_diff": 1,
+    "drama_raw": 51.26,
+    "drama_score": 38.47,
+    "domination_raw": 30.68,
+    "domination_score": 17.73,
+    "score": 38.5,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Tottenham - Bournemouth | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=kLdksEc6tlI",
+      "Tarih": "2026-12-26T17:32:02Z"
+    }
+  },
+  "5795580": {
+    "match_id": "5795580",
+    "league": "Premier Lig",
+    "date": "2026-12-26T17:30:00.000Z",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 58.53,
+    "drama_score": 43.93,
+    "domination_raw": 65.3,
+    "domination_score": 37.74,
+    "score": 43.9,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Hull City - Liverpool | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=wNY9zpM1nwA",
+      "Tarih": "2026-12-26T20:10:33Z"
+    }
   }
 }
