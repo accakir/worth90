@@ -25380,5 +25380,74 @@
       "URL": "https://www.youtube.com/watch?v=Mr4RnVpBJ_c",
       "Tarih": "2026-12-26T22:45:07Z"
     }
+  },
+  "5795576": {
+    "match_id": "5795576",
+    "league": "Premier Lig",
+    "date": "2026-12-27T14:00:00.000Z",
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "score_str": "1 - 3",
+    "goal_diff": 2,
+    "drama_raw": 33.95,
+    "drama_score": 25.48,
+    "domination_raw": 57.1,
+    "domination_score": 33.0,
+    "score": 29.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Coventry City - Chelsea | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=T0aiMPziPwM",
+      "Tarih": "2026-12-27T16:43:03Z"
+    }
+  },
+  "5795582": {
+    "match_id": "5795582",
+    "league": "Premier Lig",
+    "date": "2026-12-27T16:30:00.000Z",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 38.0,
+    "drama_score": 28.52,
+    "domination_raw": 35.62,
+    "domination_score": 20.59,
+    "score": 24.6,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Manchester United - Nottingham Forest | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=WGWJkCJ6ONs",
+      "Tarih": "2026-12-27T18:57:28Z"
+    }
+  },
+  "5795577": {
+    "match_id": "5795577",
+    "league": "Premier Lig",
+    "date": "2026-12-27T19:00:00.000Z",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 58.06,
+    "drama_score": 43.57,
+    "domination_raw": 35.3,
+    "domination_score": 20.4,
+    "score": 43.6,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Crystal Palace - Arsenal | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=14iDydXzDwc",
+      "Tarih": "2026-12-27T21:41:04Z"
+    }
   }
 }
