@@ -25357,5 +25357,28 @@
       "URL": "https://www.youtube.com/watch?v=wNY9zpM1nwA",
       "Tarih": "2026-12-26T20:10:33Z"
     }
+  },
+  "5795583": {
+    "match_id": "5795583",
+    "league": "Premier Lig",
+    "date": "2026-12-26T20:00:00Z",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "score_str": "1 - 2",
+    "goal_diff": 1,
+    "drama_raw": 71.27,
+    "drama_score": 53.49,
+    "domination_raw": 42.4,
+    "domination_score": 24.5,
+    "score": 53.5,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Newcastle United - Manchester City | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=Mr4RnVpBJ_c",
+      "Tarih": "2026-12-26T22:45:07Z"
+    }
   }
 }
