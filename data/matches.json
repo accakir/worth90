@@ -25449,5 +25449,74 @@
       "URL": "https://www.youtube.com/watch?v=14iDydXzDwc",
       "Tarih": "2026-12-27T21:41:04Z"
     }
+  },
+  "5795590": {
+    "match_id": "5795590",
+    "league": "Premier Lig",
+    "date": "2026-12-29T19:30:00.000Z",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "score_str": "0 - 5",
+    "goal_diff": 5,
+    "drama_raw": 26.02,
+    "drama_score": 19.52,
+    "domination_raw": 56.36,
+    "domination_score": 32.57,
+    "score": 32.6,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Hull City - Leeds United | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=qNVrnxzLZuI",
+      "Tarih": "2026-12-29T21:53:05Z"
+    }
+  },
+  "5795594": {
+    "match_id": "5795594",
+    "league": "Premier Lig",
+    "date": "2026-12-29T19:30:00.000Z",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "score_str": "1 - 1",
+    "goal_diff": 0,
+    "drama_raw": 65.86,
+    "drama_score": 49.43,
+    "domination_raw": 43.78,
+    "domination_score": 25.3,
+    "score": 49.4,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Tottenham - Brighton | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=Ws4uYdDMM3c",
+      "Tarih": "2026-12-29T21:51:56Z"
+    }
+  },
+  "5795588": {
+    "match_id": "5795588",
+    "league": "Premier Lig",
+    "date": "2026-12-29T20:15:00.000Z",
+    "home": "Everton",
+    "away": "Manchester City",
+    "score_str": "0 - 0",
+    "goal_diff": 0,
+    "drama_raw": 31.38,
+    "drama_score": 23.55,
+    "domination_raw": 11.77,
+    "domination_score": 6.8,
+    "score": 23.5,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Everton - Manchester City | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=KaKO68Cimrc",
+      "Tarih": "2026-12-29T22:30:02Z"
+    }
   }
 }
