@@ -25518,5 +25518,166 @@
       "URL": "https://www.youtube.com/watch?v=KaKO68Cimrc",
       "Tarih": "2026-12-29T22:30:02Z"
     }
+  },
+  "5795586": {
+    "match_id": "5795586",
+    "league": "Premier Lig",
+    "date": "2026-12-30T19:30:00.000Z",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "score_str": "1 - 3",
+    "goal_diff": 2,
+    "drama_raw": 62.72,
+    "drama_score": 47.07,
+    "domination_raw": 73.52,
+    "domination_score": 42.49,
+    "score": 44.8,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Coventry City - Brentford | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=uM3S2gZis80",
+      "Tarih": "2026-12-30T22:20:26Z"
+    }
+  },
+  "5795587": {
+    "match_id": "5795587",
+    "league": "Premier Lig",
+    "date": "2026-12-30T19:30:00.000Z",
+    "home": "Crystal Palace",
+    "away": "AFC Bournemouth",
+    "score_str": "0 - 2",
+    "goal_diff": 2,
+    "drama_raw": 52.35,
+    "drama_score": 39.28,
+    "domination_raw": 36.64,
+    "domination_score": 21.17,
+    "score": 30.2,
+    "badge": "İdare Eder",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Crystal Palace - Bournemouth | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=ooBMXqNYmR4",
+      "Tarih": "2026-12-30T21:45:46Z"
+    }
+  },
+  "5795589": {
+    "match_id": "5795589",
+    "league": "Premier Lig",
+    "date": "2026-12-30T19:30:00.000Z",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "score_str": "1 - 2",
+    "goal_diff": 1,
+    "drama_raw": 57.46,
+    "drama_score": 43.12,
+    "domination_raw": 50.3,
+    "domination_score": 29.06,
+    "score": 43.1,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Fulham - Arsenal | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=DQim14fPyKQ",
+      "Tarih": "2026-12-30T22:06:14Z"
+    }
+  },
+  "5795592": {
+    "match_id": "5795592",
+    "league": "Premier Lig",
+    "date": "2026-12-30T19:30:00.000Z",
+    "home": "Manchester United",
+    "away": "Sunderland",
+    "score_str": "2 - 0",
+    "goal_diff": 2,
+    "drama_raw": 27.28,
+    "drama_score": 20.47,
+    "domination_raw": 28.61,
+    "domination_score": 16.54,
+    "score": 18.5,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Manchester United - Sunderland | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=7dC4TWagDw8",
+      "Tarih": "2026-12-30T21:35:09Z"
+    }
+  },
+  "5795593": {
+    "match_id": "5795593",
+    "league": "Premier Lig",
+    "date": "2026-12-30T19:30:00.000Z",
+    "home": "Newcastle United",
+    "away": "Nottingham Forest",
+    "score_str": "2 - 2",
+    "goal_diff": 0,
+    "drama_raw": 71.0,
+    "drama_score": 53.28,
+    "domination_raw": 59.2,
+    "domination_score": 34.21,
+    "score": 53.3,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Newcastle - Nottingham Forest | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=NLwxnHCaTDI",
+      "Tarih": "2026-12-30T22:07:12Z"
+    }
+  },
+  "5795585": {
+    "match_id": "5795585",
+    "league": "Premier Lig",
+    "date": "2026-12-30T20:15:00.000Z",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "score_str": "2 - 5",
+    "goal_diff": 3,
+    "drama_raw": 75.7,
+    "drama_score": 56.81,
+    "domination_raw": 80.79,
+    "domination_score": 46.69,
+    "score": 46.7,
+    "badge": "İyi Maç",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Aston Villa - Liverpool | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=hMjKNRK3rtk",
+      "Tarih": "2026-12-30T22:35:13Z"
+    }
+  },
+  "5795591": {
+    "match_id": "5795591",
+    "league": "Premier Lig",
+    "date": "2026-12-30T20:15:00.000Z",
+    "home": "Ipswich Town",
+    "away": "Chelsea",
+    "score_str": "0 - 4",
+    "goal_diff": 4,
+    "drama_raw": 22.33,
+    "drama_score": 16.76,
+    "domination_raw": 43.02,
+    "domination_score": 24.86,
+    "score": 24.9,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Ipswich Town - Chelsea | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=ZuXfr4noRy0",
+      "Tarih": "2026-12-30T22:56:26Z"
+    }
   }
 }
