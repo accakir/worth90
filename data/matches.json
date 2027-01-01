@@ -25679,5 +25679,28 @@
       "URL": "https://www.youtube.com/watch?v=ZuXfr4noRy0",
       "Tarih": "2026-12-30T22:56:26Z"
     }
+  },
+  "5795600": {
+    "match_id": "5795600",
+    "league": "Premier Lig",
+    "date": "2027-01-01T20:00:00.000Z",
+    "home": "Leeds United",
+    "away": "Everton",
+    "score_str": "3 - 1",
+    "goal_diff": 2,
+    "drama_raw": 28.74,
+    "drama_score": 21.57,
+    "domination_raw": 41.73,
+    "domination_score": 24.12,
+    "score": 22.8,
+    "badge": "Uyutabilir",
+    "boxed": false,
+    "highlight": {
+      "Durum": "✅ KESİN MAÇ ÖZETİ",
+      "Kanal": "BEIN_SPORTS_TR",
+      "Başlık": "Leeds United - Everton | 19. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "URL": "https://www.youtube.com/watch?v=J-GGZ9A_NHE",
+      "Tarih": "2027-01-01T23:00:02Z"
+    }
   }
 }
